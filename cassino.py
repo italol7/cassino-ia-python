@@ -9,7 +9,6 @@ Original file is located at
 
 !pip install google-generativeai
 import google.generativeai as genai
-# Used to securely store your API key
 from google.colab import userdata
 import random
 
